@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - templates/**
+      - scripts/**
       - .github/workflows/readme.yml
   schedule:
     - cron: "17 */6 * * *"
@@ -13,17 +14,14 @@ permissions:
   contents: write
 
 jobs:
-  markscribe:
+  readme:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
 
-      - uses: muesli/readme-scribe@master
+      - run: python3 scripts/readme.py
         env:
-          GITHUB_TOKEN: ${{ secrets.PERSONAL_GITHUB_TOKEN }}
-        with:
-          template: templates/README.md.tpl
-          writeTo: README.md
+          GITHUB_TOKEN: ${{ github.token }}
 
       - uses: stefanzweifel/git-auto-commit-action@v7
         with:
