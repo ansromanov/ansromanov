@@ -6,16 +6,16 @@ I prefer small, boring systems that are easy to run and debug, and recover on th
 
 ## 👷 Currently working on
 
-- [ansromanov/moncenter](https://github.com/ansromanov/moncenter) - Gaming-style DDC/CI monitor control panel for Linux (ddcutil + Qt/QML) (today)
-- [ansromanov/onedrive-gui](https://github.com/ansromanov/onedrive-gui) - Windows-style tray app, settings and Dolphin sync marks for abraunegg/onedrive (today)
 - [ansromanov/reaper-mcp-rs](https://github.com/ansromanov/reaper-mcp-rs) - Rust MCP server for REAPER: control projects, tracks, FX, MIDI, rendering and audio analysis from an AI agent (today)
-- [ansromanov/mantis](https://github.com/ansromanov/mantis) - A fast terminal file tree viewer with syntax highlighting, markdown rendering, fuzzy search, and mouse support. (today)
+- [ansromanov/onedrive-gui](https://github.com/ansromanov/onedrive-gui) - Windows-style tray app, settings and Dolphin sync marks for abraunegg/onedrive (today)
+- [ansromanov/chappe](https://github.com/ansromanov/chappe) - The coordination chat for AI agents building things together: a quiet message bus for Claude Code, Codex and others, with a session registry and Gitea/GitHub/GitLab webhooks (today)
 - [ansromanov/lineworker](https://github.com/ansromanov/lineworker) - Keeps your pull requests moving: finds the stuck ones, repairs what it safely can, never merges (today)
+- [ansromanov/moncenter](https://github.com/ansromanov/moncenter) - Gaming-style DDC/CI monitor control panel for Linux (ddcutil + Qt/QML) (today)
 
 ## 🔭 Latest releases I've contributed to
 
-- [chappe](https://github.com/ansromanov/chappe) ([v0.2.0](https://github.com/ansromanov/chappe/releases/tag/v0.2.0), 1 day ago) - The coordination chat for AI agents building things together: a quiet message bus for Claude Code, Codex and others, with a session registry and Gitea/GitHub/GitLab webhooks
-- [guitar-tabs-rs](https://github.com/ansromanov/guitar-tabs-rs) ([v0.4.0](https://github.com/ansromanov/guitar-tabs-rs/releases/tag/v0.4.0), 1 day ago) - Guitar tabs in Rust: convert Guitar Pro, MIDI and MusicXML, prepare songs for a DAW, transpose and change tunings (Drop D, Drop B, Eb), generate drums, bass and harmony.
-- [lineworker](https://github.com/ansromanov/lineworker) ([v0.3.0](https://github.com/ansromanov/lineworker/releases/tag/v0.3.0), 1 day ago) - Keeps your pull requests moving: finds the stuck ones, repairs what it safely can, never merges
-- [mantis](https://github.com/ansromanov/mantis) ([v0.30.0](https://github.com/ansromanov/mantis/releases/tag/v0.30.0), 1 day ago) - A fast terminal file tree viewer with syntax highlighting, markdown rendering, fuzzy search, and mouse support.
-- [reaper-mcp-rs](https://github.com/ansromanov/reaper-mcp-rs) ([v0.3.0](https://github.com/ansromanov/reaper-mcp-rs/releases/tag/v0.3.0), 1 day ago) - Rust MCP server for REAPER: control projects, tracks, FX, MIDI, rendering and audio analysis from an AI agent
+- [reaper-mcp-rs](https://github.com/ansromanov/reaper-mcp-rs) ([v0.3.1](https://github.com/ansromanov/reaper-mcp-rs/releases/tag/v0.3.1), today) - Rust MCP server for REAPER: control projects, tracks, FX, MIDI, rendering and audio analysis from an AI agent
+- [chappe](https://github.com/ansromanov/chappe) ([v0.2.1](https://github.com/ansromanov/chappe/releases/tag/v0.2.1), today) - The coordination chat for AI agents building things together: a quiet message bus for Claude Code, Codex and others, with a session registry and Gitea/GitHub/GitLab webhooks
+- [onedrive-gui](https://github.com/ansromanov/onedrive-gui) ([v0.1.1](https://github.com/ansromanov/onedrive-gui/releases/tag/v0.1.1), today) - Windows-style tray app, settings and Dolphin sync marks for abraunegg/onedrive
+- [lineworker](https://github.com/ansromanov/lineworker) ([v0.4.0](https://github.com/ansromanov/lineworker/releases/tag/v0.4.0), today) - Keeps your pull requests moving: finds the stuck ones, repairs what it safely can, never merges
+- [guitar-tabs-rs](https://github.com/ansromanov/guitar-tabs-rs) ([v0.5.0](https://github.com/ansromanov/guitar-tabs-rs/releases/tag/v0.5.0), today) - Guitar tabs in Rust: convert Guitar Pro, MIDI and MusicXML, prepare songs for a DAW, transpose and change tunings (Drop D, Drop B, Eb), generate drums, bass and harmony.
