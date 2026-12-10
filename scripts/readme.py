@@ -10,6 +10,7 @@ import urllib.request
 from datetime import datetime, timezone
 
 USER = os.environ.get("GITHUB_REPOSITORY_OWNER", "ansromanov")
+ORGS = ["CursedWay-Audio"]
 TOKEN = os.environ.get("GITHUB_TOKEN")
 
 
@@ -40,11 +41,13 @@ def latest_release(repo):
         raise
 
 
-# shortcut: only the 30 most recently pushed owned repos are scanned; raise per_page if releases go missing.
-repos = [
-    r for r in api(f"users/{USER}/repos?type=owner&sort=pushed&per_page=30")
-    if not r["fork"] and not r["archived"] and r["name"] != USER
-]
+# shortcut: only the 30 most recently pushed repos per owner are scanned; raise per_page if releases go missing.
+sources = [f"users/{USER}/repos?type=owner"] + [f"orgs/{o}/repos?type=public" for o in ORGS]
+repos = sorted(
+    (r for src in sources for r in api(f"{src}&sort=pushed&per_page=30")
+     if not r["fork"] and not r["archived"] and r["name"] != USER),
+    key=lambda r: r["pushed_at"], reverse=True,
+)
 
 contributions = [
     f"- [{r['full_name']}]({r['html_url']}) - {r['description'] or ''} ({ago(r['pushed_at'])})"
