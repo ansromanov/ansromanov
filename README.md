@@ -14,7 +14,7 @@ I prefer small, boring systems that are easy to run and debug, and recover on th
 
 ## 🔭 Latest releases I've contributed to
 
-- [cwa-releases](https://github.com/CursedWay-Audio/cwa-releases) ([bassgod-v0.3.20](https://github.com/CursedWay-Audio/cwa-releases/releases/tag/bassgod-v0.3.20), today) - Public downloads of CursedWay Audio plugins, apps and the launcher (binaries only, no source)
+- [cwa-releases](https://github.com/CursedWay-Audio/cwa-releases) ([thunderbass-v0.3.13](https://github.com/CursedWay-Audio/cwa-releases/releases/tag/thunderbass-v0.3.13), today) - Public downloads of CursedWay Audio plugins, apps and the launcher (binaries only, no source)
 - [chappe](https://github.com/ansromanov/chappe) ([v0.16.0](https://github.com/ansromanov/chappe/releases/tag/v0.16.0), today) - The coordination chat for AI agents building things together: a quiet message bus for Claude Code, Codex and others, with a session registry and Gitea/GitHub/GitLab webhooks
 - [lineworker](https://github.com/ansromanov/lineworker) ([v0.18.0](https://github.com/ansromanov/lineworker/releases/tag/v0.18.0), today) - Keeps your pull requests moving: finds the stuck ones, repairs what it safely can, never merges
 - [reaper-mcp-rs](https://github.com/CursedWay-Audio/reaper-mcp-rs) ([v0.9.0](https://github.com/CursedWay-Audio/reaper-mcp-rs/releases/tag/v0.9.0), today) - Rust MCP server for REAPER: control projects, tracks, FX, MIDI, rendering and audio analysis from an AI agent
