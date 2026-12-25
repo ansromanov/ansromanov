@@ -10,12 +10,12 @@ I prefer small, boring systems that are easy to run and debug, and recover on th
 - [CursedWay-Audio/reaper-mcp-rs](https://github.com/CursedWay-Audio/reaper-mcp-rs) - Rust MCP server for REAPER: control projects, tracks, FX, MIDI, rendering and audio analysis from an AI agent (today)
 - [ansromanov/mantis](https://github.com/ansromanov/mantis) - A fast terminal file tree viewer with syntax highlighting, markdown rendering, fuzzy search, and mouse support. (today)
 - [ansromanov/moncenter](https://github.com/ansromanov/moncenter) - Gaming-style DDC/CI monitor control panel for Linux (ddcutil + Qt/QML) (today)
-- [ansromanov/lineworker](https://github.com/ansromanov/lineworker) - Keeps your pull requests moving: finds the stuck ones, repairs what it safely can, never merges (today)
+- [ansromanov/lineworker](https://github.com/ansromanov/lineworker) - Keeps your pull requests moving: finds the stuck ones, repairs what it safely can, never merges (1 day ago)
 
 ## 🔭 Latest releases I've contributed to
 
 - [guitar-tabs-rs](https://github.com/CursedWay-Audio/guitar-tabs-rs) ([v0.15.0](https://github.com/CursedWay-Audio/guitar-tabs-rs/releases/tag/v0.15.0), today) - Guitar tabs in Rust: convert Guitar Pro, MIDI and MusicXML, prepare songs for a DAW, transpose and change tunings (Drop D, Drop B, Eb), generate drums, bass and harmony.
-- [reaper-mcp-rs](https://github.com/CursedWay-Audio/reaper-mcp-rs) ([v0.12.0](https://github.com/CursedWay-Audio/reaper-mcp-rs/releases/tag/v0.12.0), today) - Rust MCP server for REAPER: control projects, tracks, FX, MIDI, rendering and audio analysis from an AI agent
-- [chappe](https://github.com/ansromanov/chappe) ([v0.23.0](https://github.com/ansromanov/chappe/releases/tag/v0.23.0), today) - The coordination chat for AI agents building things together: a quiet message bus for Claude Code, Codex and others, with a session registry and Gitea/GitHub/GitLab webhooks
+- [reaper-mcp-rs](https://github.com/CursedWay-Audio/reaper-mcp-rs) ([v0.12.0](https://github.com/CursedWay-Audio/reaper-mcp-rs/releases/tag/v0.12.0), 1 day ago) - Rust MCP server for REAPER: control projects, tracks, FX, MIDI, rendering and audio analysis from an AI agent
+- [chappe](https://github.com/ansromanov/chappe) ([v0.23.0](https://github.com/ansromanov/chappe/releases/tag/v0.23.0), 1 day ago) - The coordination chat for AI agents building things together: a quiet message bus for Claude Code, Codex and others, with a session registry and Gitea/GitHub/GitLab webhooks
 - [lineworker](https://github.com/ansromanov/lineworker) ([v0.18.0](https://github.com/ansromanov/lineworker/releases/tag/v0.18.0), 4 days ago) - Keeps your pull requests moving: finds the stuck ones, repairs what it safely can, never merges
-- [ci-workflows](https://github.com/ansromanov/ci-workflows) ([v1.1.0](https://github.com/ansromanov/ci-workflows/releases/tag/v1.1.0), 6 days ago) - Reusable GitHub Actions workflows and actions: Dependabot auto-merge re-arm, CI aggregate gate, code-review gate
+- [ci-workflows](https://github.com/ansromanov/ci-workflows) ([v1.1.0](https://github.com/ansromanov/ci-workflows/releases/tag/v1.1.0), 1 week ago) - Reusable GitHub Actions workflows and actions: Dependabot auto-merge re-arm, CI aggregate gate, code-review gate
