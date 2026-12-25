@@ -6,11 +6,11 @@ I prefer small, boring systems that are easy to run and debug, and recover on th
 
 ## 👷 Currently working on
 
+- [CursedWay-Audio/guitar-tabs-rs](https://github.com/CursedWay-Audio/guitar-tabs-rs) - Guitar tabs in Rust: convert Guitar Pro, MIDI and MusicXML, prepare songs for a DAW, transpose and change tunings (Drop D, Drop B, Eb), generate drums, bass and harmony. (today)
+- [ansromanov/moncenter](https://github.com/ansromanov/moncenter) - Gaming-style DDC/CI monitor control panel for Linux (ddcutil + Qt/QML) (today)
+- [CursedWay-Audio/reaper-mcp-rs](https://github.com/CursedWay-Audio/reaper-mcp-rs) - Rust MCP server for REAPER: control projects, tracks, FX, MIDI, rendering and audio analysis from an AI agent (today)
 - [ansromanov/lineworker](https://github.com/ansromanov/lineworker) - Keeps your pull requests moving: finds the stuck ones, repairs what it safely can, never merges (today)
 - [CursedWay-Audio/.github](https://github.com/CursedWay-Audio/.github) - Organisation profile, community health files and shared CI notes for CursedWay-Audio (today)
-- [CursedWay-Audio/reaper-mcp-rs](https://github.com/CursedWay-Audio/reaper-mcp-rs) - Rust MCP server for REAPER: control projects, tracks, FX, MIDI, rendering and audio analysis from an AI agent (today)
-- [ansromanov/chappe](https://github.com/ansromanov/chappe) - The coordination chat for AI agents building things together: a quiet message bus for Claude Code, Codex and others, with a session registry and Gitea/GitHub/GitLab webhooks (today)
-- [CursedWay-Audio/guitar-tabs-rs](https://github.com/CursedWay-Audio/guitar-tabs-rs) - Guitar tabs in Rust: convert Guitar Pro, MIDI and MusicXML, prepare songs for a DAW, transpose and change tunings (Drop D, Drop B, Eb), generate drums, bass and harmony. (today)
 
 ## 🔭 Latest releases I've contributed to
 
