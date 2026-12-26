@@ -9,7 +9,7 @@ I prefer small, boring systems that are easy to run and debug, and recover on th
 - [CursedWay-Audio/guitar-tabs-rs](https://github.com/CursedWay-Audio/guitar-tabs-rs) - Guitar tabs in Rust: convert Guitar Pro, MIDI and MusicXML, prepare songs for a DAW, transpose and change tunings (Drop D, Drop B, Eb), generate drums, bass and harmony. (today)
 - [CursedWay-Audio/reaper-mcp-rs](https://github.com/CursedWay-Audio/reaper-mcp-rs) - Rust MCP server for REAPER: control projects, tracks, FX, MIDI, rendering and audio analysis from an AI agent (today)
 - [ansromanov/mantis](https://github.com/ansromanov/mantis) - A fast terminal file tree viewer with syntax highlighting, markdown rendering, fuzzy search, and mouse support. (today)
-- [ansromanov/moncenter](https://github.com/ansromanov/moncenter) - Gaming-style DDC/CI monitor control panel for Linux (ddcutil + Qt/QML) (today)
+- [ansromanov/moncenter](https://github.com/ansromanov/moncenter) - Gaming-style DDC/CI monitor control panel for Linux (ddcutil + Qt/QML) (1 day ago)
 - [ansromanov/lineworker](https://github.com/ansromanov/lineworker) - Keeps your pull requests moving: finds the stuck ones, repairs what it safely can, never merges (1 day ago)
 
 ## 🔭 Latest releases I've contributed to
