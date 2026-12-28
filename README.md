@@ -8,7 +8,7 @@ I prefer small, boring systems that are easy to run and debug, and recover on th
 
 - [CursedWay-Audio/wireaudio](https://github.com/CursedWay-Audio/wireaudio) - CoreAudio-style low-latency ALSA studio engine, multi-client shared audio bus, and desktop control center for Linux (today)
 - [ansromanov/onedrive-gui](https://github.com/ansromanov/onedrive-gui) - Windows-style tray app, settings and Dolphin sync marks for abraunegg/onedrive (today)
-- [CursedWay-Audio/.github](https://github.com/CursedWay-Audio/.github) - Organisation profile, community health files and shared CI notes for CursedWay-Audio (today)
+- [CursedWay-Audio/.github](https://github.com/CursedWay-Audio/.github) - Organisation profile, community health files and shared CI notes for CursedWay-Audio (1 day ago)
 - [CursedWay-Audio/guitar-tabs-rs](https://github.com/CursedWay-Audio/guitar-tabs-rs) - Guitar tabs in Rust: convert Guitar Pro, MIDI and MusicXML, prepare songs for a DAW, transpose and change tunings (Drop D, Drop B, Eb), generate drums, bass and harmony. (1 day ago)
 - [CursedWay-Audio/reaper-mcp-rs](https://github.com/CursedWay-Audio/reaper-mcp-rs) - Rust MCP server for REAPER: control projects, tracks, FX, MIDI, rendering and audio analysis from an AI agent (1 day ago)
 
