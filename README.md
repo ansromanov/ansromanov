@@ -6,11 +6,11 @@ I prefer small, boring systems that are easy to run and debug, and recover on th
 
 ## 👷 Currently working on
 
-- [ansromanov/lineworker](https://github.com/ansromanov/lineworker) - Keeps your pull requests moving: finds the stuck ones, repairs what it safely can, never merges (today)
-- [ansromanov/neon-invanders](https://github.com/ansromanov/neon-invanders) - Experience writing retro game from scratch for Build Games Challenge: Build Classics with Amazon Q Developer CLI (today)
-- [CursedWay-Audio/reaper-mcp-rs](https://github.com/CursedWay-Audio/reaper-mcp-rs) - Rust MCP server for REAPER: control projects, tracks, FX, MIDI, rendering and audio analysis from an AI agent (today)
+- [ansromanov/mantis](https://github.com/ansromanov/mantis) - A fast terminal file tree viewer with syntax highlighting, markdown rendering, fuzzy search, and mouse support. (today)
+- [ansromanov/moncenter](https://github.com/ansromanov/moncenter) - Gaming-style DDC/CI monitor control panel for Linux (ddcutil + Qt/QML) (today)
 - [CursedWay-Audio/guitar-tabs-rs](https://github.com/CursedWay-Audio/guitar-tabs-rs) - Guitar tabs in Rust: convert Guitar Pro, MIDI and MusicXML, prepare songs for a DAW, transpose and change tunings (Drop D, Drop B, Eb), generate drums, bass and harmony. (today)
-- [CursedWay-Audio/tabsplay-tui](https://github.com/CursedWay-Audio/tabsplay-tui) - A fast terminal viewer and player for .gp files (today)
+- [CursedWay-Audio/reaper-mcp-rs](https://github.com/CursedWay-Audio/reaper-mcp-rs) - Rust MCP server for REAPER: control projects, tracks, FX, MIDI, rendering and audio analysis from an AI agent (today)
+- [ansromanov/lineworker](https://github.com/ansromanov/lineworker) - Keeps your pull requests moving: finds the stuck ones, repairs what it safely can, never merges (today)
 
 ## 🔭 Latest releases I've contributed to
 
